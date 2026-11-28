@@ -27,7 +27,13 @@
       }
     ]
   },
-  "quotes": [],
+  "quotes": [
+    {
+      "text": "",
+      "author": "",
+      "source": ""
+    }
+  ],
   "stats": [
     {
       "value": "50+",
