@@ -149,7 +149,10 @@ function renderProjects(projects) {
   const container = document.getElementById('projects-grid');
   if (!container || !projects) return;
 
-  container.innerHTML = projects.map(proj => {
+  // Filter out 'other' category — these are unlisted/uncategorized games
+  const visibleProjects = projects.filter(proj => proj.category !== 'other');
+
+  container.innerHTML = visibleProjects.map(proj => {
     let linksHtml = '';
     if (proj.links) {
       if (proj.links.itch) linksHtml += `<a href="${proj.links.itch}" target="_blank" class="btn-primary">Itch.io</a>`;

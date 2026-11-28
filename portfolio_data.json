@@ -9,7 +9,7 @@
     "location": "Cairo, Egypt",
     "email": "Mohamed.5.20047@gmail.com",
     "phone": "+20 1157467984",
-    "resume_path": "assets/docs/Mohamed_Mostafa_Resume_2.pdf",
+    "resume_path": "assets/docs/Mohamed Mostafa Resuem 28-11.pdf",
     "hello_badge": "HELLO, I'M",
     "bone_tooltip": "206 عضمة",
     "floating_cards": [
@@ -140,8 +140,8 @@
       "role": "Game Developer (Part-Time)",
       "company": "Al-Arcade Studio",
       "type": "Part-Time",
-      "dates": "Apr 2026–Present",
-      "current": true,
+      "dates": "Apr 2026–May 2026",
+      "current": false,
       "bullets": [
         "Integrated Unity with Supabase for auth & data management",
         "Enhanced game feel using DOTween for polished player feedback",
@@ -225,7 +225,23 @@
       }
     },
     {
-      "id": "backyard",
+      "id": "copypaste",
+      "title": "Copy Paste",
+      "category": "published",
+      "role": "Developer",
+      "description": "An award-winning puzzle game — Awarded 2nd place at the IEEE Mansura branch Victoris competition. Working to publish on Steam soon.",
+      "tech": [
+        "Unity",
+        "C#"
+      ],
+      "thumbnail": "https://img.itch.zone/aW1nLzMxMjEyMzg3LmpwZw==/110x87%23c/CAq9Sg.jpg",
+      "links": {
+        "itch": "https://weirdothen.itch.io/copy-paste",
+        "github": "https://github.com/Weirdothen/Iterations_",
+        "youtube": ""
+      }
+    },
+    {
       "title": "Back Yard",
       "category": "gamejam",
       "role": "Developer",
@@ -234,7 +250,7 @@
         "Unity",
         "C#"
       ],
-      "thumbnail": "https://img.itch.zone/aW1nLzE1MjUzNTYzLnBuZw==/315x250%23c/M8EgJE.png",
+      "thumbnail": "https://img.itch.zone/aW1nLzMyNjc5NzEzLmpwZWc=/315x250%23c/634%2Fjs.jpeg",
       "links": {
         "itch": "https://mohamed20047.itch.io/back-yard",
         "github": "",
@@ -244,7 +260,7 @@
     {
       "id": "kitchen",
       "title": "Kitchen Chaos",
-      "category": "published",
+      "category": "other",
       "role": "Developer",
       "description": "A cooking game built in Unity with fun kitchen mechanics and fast-paced gameplay.",
       "tech": [
@@ -329,7 +345,7 @@
     {
       "id": "bolt",
       "title": "2D Platformer Bolt",
-      "category": "published",
+      "category": "other",
       "role": "Developer",
       "description": "A 2D platformer built for KM-Developer tutorials — fully published and playable on Itch.io.",
       "tech": [
@@ -407,33 +423,29 @@
     "description": "Bridging university education and industry requirements through high-quality education, hands-on training, and creative events.",
     "metrics": [
       {
-        "value": "23+",
+        "value": "25+",
         "label": "Team Members"
       },
       {
-        "value": "50+",
+        "value": "70+",
         "label": "Students Trained"
       },
       {
-        "value": "30+",
+        "value": "67+",
         "label": "Games Completed"
       },
       {
-        "value": "52",
+        "value": "170+",
         "label": "Game Jam Participants"
       },
       {
-        "value": "19",
-        "label": "Games in 4 Days"
-      },
-      {
-        "value": "240+",
+        "value": "+800+",
         "label": "Event Tickets"
       }
     ],
     "links": {
       "linkedin": "https://www.linkedin.com/company/fcai-cu-game-development-club/",
-      "linktree": "https://linktr.ee/fcai_gd"
+      "linktree": "https://linktr.ee/FCAI_GDClub"
     }
   },
   "links": {
