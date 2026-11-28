@@ -54,14 +54,18 @@ function renderAbout(identity, quotes, stats) {
     boneTooltip.textContent = identity.bone_tooltip;
   }
 
-  // Blockquote — first quote from JSON
+  // Blockquote — first quote from JSON (remove if empty)
   const quoteContainer = document.getElementById('about-quote');
-  if (quoteContainer && quotes && quotes.length > 0) {
-    const q = quotes[0];
-    quoteContainer.innerHTML = `
-      <p>"${q.text}"</p>
-      <footer>— ${q.author}${q.source ? `, <cite>${q.source}</cite>` : ''}</footer>
-    `;
+  if (quoteContainer) {
+    const q = quotes && quotes.length > 0 ? quotes[0] : null;
+    if (q && q.text && q.text.trim()) {
+      quoteContainer.innerHTML = `
+        <p>"${q.text}"</p>
+        <footer>— ${q.author}${q.source ? `, <cite>${q.source}</cite>` : ''}</footer>
+      `;
+    } else {
+      quoteContainer.remove();
+    }
   }
 
   // Bio paragraph
